@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hello there, I'm Portugal262 🎯
 
-<!--
-**Portugal262/Portugal262** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software architect. Terminal dweller.
 
-Here are some ideas to get you started:
+I'm a software architect. Keep calm and refactor. Writing from Cambridge, MA, USA.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Fun fact
+
+- ⚡ I own more keyboards than desks.
+
+## Spoken languages
+
+- Learning Czech
+
+## Things I'm into
+
+- Linux
+- APIs
+
+## Things I build with
+
+- `OCaml`
+- `Go`
+- `Kotlin`
+- `Python & FastAPI`
+- `JavaScript & Node.js`
+- `Rust`
+- `Java & Kotlin`
+
+_Cheers!_
